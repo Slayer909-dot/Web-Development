@@ -1,0 +1,75 @@
+div {
+  box-sizing: border-box;
+}
+.box {
+  width: 400px;
+  padding: 15px;
+  overflow: hidden;
+  box-shadow: 1px 1px 4px 0px cadetblue;
+  border-radius: 10px;
+  margin: auto;
+  background-color: cadetblue;
+}
+input {
+  width: 100%;
+}
+select {
+  width: 100%;
+}
+label {
+  width: 500px;
+  float: left;
+}
+textarea {
+  width: 100%;
+}
+.control {
+  width: 100%;
+  float: left;
+  padding: 8px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+  box-sizing: border-box;
+  border: 1px solid #333;
+}
+.btn-post {
+  float: right;
+  padding: 13px 15px;
+  background-color: blue;
+  color: cadetblue;
+  cursor: pointer;
+  border-radius: 10px;
+  box-shadow: 1px 1px 3px 0px lavenderblush;
+  text-decoration: none;
+}
+.data {
+  width: 1500px;
+  height: 40px;
+  border-collapse: collapse;
+  background-color: aquamarine;
+  font-family: "Khmer OS Siemreap";
+  font-size: 20px;
+  color: white;
+}
+/* .even {
+  float: right;
+  width: 130%;
+  padding: 8px 15px;
+  background-color: blue;
+  cursor: pointer;
+  color: aliceblue;
+} */
+/* h1 {
+  text-align: center;
+  color: blue;
+}
+.even:hover {
+  opacity: 0.9;
+}
+.pheak {
+  width: 100%;
+}
+.book {
+  width: 50dvh;
+  background-color: darkolivegreen;
+} */
